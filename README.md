@@ -15,6 +15,14 @@ Project Vagabond is a high-performance, KDE Plasma 6-based distribution built on
 4. Click **"Install Project Vagabond"** on the desktop.
 
 ### 🛠 Tech Specs
-- **Base:** Debian Unstable (Sid)
+- **Base:** Debian 13 (Trixie)
 - **Init:** systemd
 - **Default Shell:** Bash (with Vagabond-Logo)
+
+ ### 🛠 How to Install
+
+* **Boot:** Select "Project Vagabond (Live)" from your boot menu.
+* **Test:** Ensure your Wi-Fi and Sound are working.
+* **Install:** Click the "Install Vagabond" icon on the desktop.
+* **Configure:** Follow the prompts to create your username and password.
+* **Restart:** Unplug the USB when prompted and enjoy your new workstation.
