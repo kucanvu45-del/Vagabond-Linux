@@ -1,28 +1,40 @@
-# Project Vagabond v0.3-alpha 🌌
+# ᴠ ᴀ ɢ ᴀ ʙ ᴏ ɴ ᴅ   ᴏ ꜱ
+> **Version:** 0.4-alpha  
+> **Base:** Debian Bookworm  
+> **Theme:** Electric Blue / Charcoal
 
-Project Vagabond is a high-performance, KDE Plasma 6-based distribution built on Debian Sid, optimized for gaming, hardware flashing, and a "free-life" mobile workflow.
+ᴠᴀɢᴀʙᴏɴᴅ is a terminal-centric, performance-oriented live operating system. Built for users who need a "Free Life" desktop—unrestricted, aesthetically sharp, and hardware-ready.
 
-### ✨ Features
-- **Kernel:** High-responsiveness Liquorix Kernel (optional) / Stable Debian.
-- **Desktop:** Pure KDE Plasma 6 (Custom Vagabond "Alpha" Branding).
-- **Tools:** Pre-configured `udev` rules for MTK devices.
-- **Installer:** Calamares GUI (User-defined /home/, username, and encryption).
+---
 
-### 🚀 Getting Started
-1. Download the ISO.
-2. Flash to USB using **Ventoy** (Recommended) or Rufus.
-3. Boot into the Live Environment (Wi-Fi drivers pre-loaded).
-4. Click **"Install Project Vagabond"** on the desktop.
+## ⚡ Quick Start
+Once booted into the live environment, open **Konsole** to access the Vagabond toolset:
 
-### 🛠 Tech Specs
-- **Base:** Debian 13 (Trixie)
-- **Init:** systemd
-- **Default Shell:** Bash (with Vagabond-Logo)
+* `vagabond` - Display system identity and health.
+* `v-sync` - Synchronize and update system archives with a custom UI.
+* `alt + c` - Interactive fuzzy-search for directories (powered by fzf).
+* `ctrl + t` - Interactive fuzzy-search for files.
 
- ### 🛠 How to Install
+## 🛠 Hardware & Electronics
+Vagabond comes pre-loaded with drivers for common laptops (Intel/AMD) and specialized tools for hardware interaction:
 
-* **Boot:** Select "Project Vagabond (Live)" from your boot menu.
-* **Test:** Ensure your Wi-Fi and Sound are working.
-* **Install:** Click the "Install Vagabond" icon on the desktop.
-* **Configure:** Follow the prompts to create your username and password.
-* **Restart:** Unplug the USB when prompted and enjoy your new workstation.
+### **MTK Power Tools**
+Designed for device maintenance and firmware tasks:
+* `v-mtk-fix` - Set DA and VBMeta flags.
+* `v-mtk-wipe` - Clean userdata, cache, and metadata partitions.
+* `v-mtk-reset` - Force device reset.
+
+## 🎨 Aesthetic Identity
+The system is locked to a high-contrast **Electric Blue** (#00d4ff) accent theme. 
+- **UI Font:** Inter
+- **Terminal Font:** JetBrains Mono
+- **Shell:** Zsh (Pre-configured with auto-suggestions and syntax highlighting)
+
+## 📦 Installation
+1. Download the latest `.iso` from the [Releases](link-to-your-release) page.
+2. Flash to a USB drive or move to a **Ventoy** partition.
+3. Disable **Secure Boot** in your BIOS settings.
+4. Boot and enjoy the Free Life.
+
+---
+*Built for the independent. Optimized for the ProBook. Designed for the terminal.*
